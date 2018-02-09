@@ -26,3 +26,18 @@ Att få saker att ligga där man vill att dem ska ligga.
 ## Vad ska jag göra nästa gång?
 
 försöka göra klart header.
+
+
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+lade till en meny knapp och konto knapp.
+
+## Vad har varit svårt?
+
+Att förstå hur detta funkar och få det att ligga där man vill
+
+## Vad ska jag göra nästa gång?
+
+lägga till mer funktionalitet till menyn.
