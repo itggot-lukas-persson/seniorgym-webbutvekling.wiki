@@ -41,3 +41,18 @@ Att förstå hur detta funkar och få det att ligga där man vill
 ## Vad ska jag göra nästa gång?
 
 lägga till mer funktionalitet till menyn.
+
+
+# 2018-03-16
+
+## Vad har jag gjort idag?
+
+Kollade på feedback i minimatris och började photoshopa en bild att lägga in på sidan
+
+## Vad har varit svårt?
+
+Att komma ihåg allt man kan göra i photoshop och få bilden att se bra ut.
+
+## Vad ska jag göra nästa gång?
+
+Bli klar med bilden och lägga in den på sidan, minska antalet css filer och stasis.
